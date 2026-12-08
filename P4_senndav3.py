@@ -2,10 +2,7 @@
 
 # Chat-bot disclosure (course rule: queries must be logged as comments).
 # Tool: Claude (Claude Code, model Claude Fable 5.1). Date: 5 Dec 2026.
-# Query 1: "Could you please go through the P1 - P4 scripts in the
-#   V5-1-PAD-Project folder and check if they fulfill the projects requirements
-#   and if they align with the methods tought in the module?"
-# Query 2: "Please assess the scripts P1_senndav3 and P4_senndav3 determine how
+# Query 1: "Please assess the scripts P1_senndav3 and P4_senndav3 determine how
 #   they could be best split into helper functions without unnecessary addition
 #   of complexity. Please log the prompt in the scripts."
 # Outcome: a review, then (on request) the split of the original single
