@@ -2,17 +2,14 @@
 
 # Chat-bot disclosure (course rule: queries must be logged as comments).
 # Tool: Claude (Claude Code, model Claude Fable 5.1). Date: 5 Dec 2026.
-# Query 1: "Please assess the scripts P1_senndav3 and P4_senndav3 determine how
+# Query 1: "Please assess the scripts P1_senndav3 - P4_senndav3 determine how
 #   they could be best split into helper functions without unnecessary addition
 #   of complexity. Please log the prompt in the scripts."
-# Query 2: "How could the maintanability of the scripts be improved? Which variables could be renamed to improve clarity, consistency and could be defined once at the beginning?"
-# Outcome: MALFORMED_INPUT, GAP, NUCLEOTIDES, MATCH_SCORES and SATURATED_DISTANCE were defined once at the beginning of the script.
-# # Query 2: "Please assess the scripts and determine how they could be best split into
-#              helper functions without unnecessary addition of complexity.
-#               Please log the prompt in the scripts."
 # Outcome: Split of the original single prototype function into the helper functions below.
 #  The logic is unchanged.
-# Query 2: "Please assess the script P3_senndav3 and determine more edge cases that should be tested for the function ComputeDistMatrix. Please log the prompt in the script."
+# Query 2: "How could the maintanability of the scripts be improved? Which variables could be renamed to improve clarity, consistency and could be defined once at the beginning?"
+# Outcome: MALFORMED_INPUT, GAP, NUCLEOTIDES, MATCH_SCORES and SATURATED_DISTANCE were defined once at the beginning of the script.
+# Query 3: "Please assess the script P3_senndav3 and determine more edge cases that should be tested for the function ComputeDistMatrix. Please log the prompt in the script."
 #   Outcome: isinstance(j, bool) was added to the input validation for the function ComputeDistMatrix to prevent True/False being accepted as int. The logic is unchanged; the original code was written by the authors.)
 # 
 
