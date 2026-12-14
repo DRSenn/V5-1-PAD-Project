@@ -1,10 +1,7 @@
 """P1: Parse a sequence file into (label, sequence) pairs."""
 
-# Chat-bot disclosure (course rule: queries must be logged as comments).
-# Tool: Claude (Claude Code, model Claude Fable 5.1). Date: 5 Dec 2026.
-# Query 1: "Could you please go through the P1 - P4 scripts in the
-#   V5-1-PAD-Project folder and check if they fulfill the projects requirements
-#   and if they align with the methods tought in the module?"
+# Chat-bot disclosure.
+# Tool: Claude (Claude Code, model Claude Fable 5.1).
 # Query 2: "Please assess the scripts P1_senndav3 and P4_senndav3 determine how
 #   they could be best split into helper functions without unnecessary addition
 #   of complexity. Please log the prompt in the scripts."

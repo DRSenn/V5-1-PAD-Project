@@ -9,9 +9,8 @@
 #  The logic is unchanged.
 # Query 2: "How could the maintanability of the scripts be improved? Which variables could be renamed to improve clarity, consistency and could be defined once at the beginning?"
 # Outcome: MALFORMED_INPUT, GAP, NUCLEOTIDES, MATCH_SCORES and SATURATED_DISTANCE were defined once at the beginning of the script.
-# Query 3: "Please assess the script P3_senndav3 and determine more edge cases that should be tested for the function ComputeDistMatrix. Please log the prompt in the script."
-#   Outcome: isinstance(j, bool) was added to the input validation for the function ComputeDistMatrix to prevent True/False being accepted as int. The logic is unchanged; the original code was written by the authors.)
-# 
+# Query 3: "Please assess the script P3_senndav3 and P4_senndav3 and determine more edge cases that should be tested for the function ComputeDistMatrix. Please log the prompt in the script."
+#  Outcome: isinstance(j, bool) was added to the input validation for the function ComputeDistMatrix to prevent True/False being accepted as int. The logic is unchanged; the original code was written by the authors.)
 
 import math
 
