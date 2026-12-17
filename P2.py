@@ -1,6 +1,10 @@
 """P2: Align every pair of sequences by dynamic programming."""
 
 # AI use (queries logged as required by the project rules)
+# - ChatGPT, 05 Dec 2026 (query summary): "I'm adapting a YouTube tutorial to solve P2,
+#   but I'm struggling with the traceback implementation."
+#   -> assisted with traceback implementation, indexing and debugging,
+#   and provided guidance on other parts of the algorithm.
 # - Claude, 14 Dec 2026: "...test if these scripts together would fulfill the
 #   project expectations and work together?", "How big of a change would the fix
 #   of the recursion limit be?" and "Does the P2 script need the alphabet check?"
