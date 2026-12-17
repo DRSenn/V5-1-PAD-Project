@@ -2,12 +2,13 @@
 
 # AI use
 # - ChatGPT: "How can I improve my ParseSeqFile implementation?"
-#    -> validation separated into a helper function.
-# - Claude: "...check the scripts P1_lorqrz, P2_lorqrz, P3_senndav3
-#   and P4_senndav3 and test if these scripts together would fulfill the project
-#   expectations and work together?" -> sequence upper-cased, because P2 compares
-#   characters case-sensitively.
-# Claude was also used to explain and test the code; those queries did not change it.
+#   -> validation separated into a helper function.
+# - Claude: "...check the scripts P1_lorqrz, P2_lorqrz, P3_senndav3 and
+#   P4_senndav3 and test if these scripts together would fulfill the project
+#   expectations and work together?" -> sequence upper-cased, because P2
+#   compares characters case-sensitively.
+# Claude was also used to explain and test the code; those queries did not
+# change it.
 
 
 def ParseSeqFile(filename):

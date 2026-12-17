@@ -1,17 +1,19 @@
 """P3: Calculate a matrix of pairwise Jukes-Cantor distances."""
 
 # AI use (queries logged as required by the project rules)
-# - Claude, 5 Dec 2026: "Please assess the scripts P1_senndav3 - P4_senndav3 determine
-#   how they could be best split into helper functions ..." -> p_distance and
-#   jukes_cantor_distance split off; logic unchanged.
-# - Claude: "How could the maintanability of the scripts be improved? ..." ->
-#   MALFORMED_INPUT, GAP and SATURATED_DISTANCE defined once at the top.
-# - Claude: "...determine more edge cases that should be tested for the function
-#   ComputeDistMatrix..." -> True/False rejected as indices.
-# - ChatGPT (Summary): "Review the scripts and suggest improvements.", then Claude: "What are the minimal
-#   changes which we still should implement?" -> validation moved into it's own function
-#   validate_alignments and count_sequences; logic unchanged.
-# Claude was also used to explain and test the code; those queries did not change it.
+# - Claude, 5 Dec 2026: "Please assess the scripts P1_senndav3 - P4_senndav3
+#   determine how they could be best split into helper functions ..."
+#   -> p_distance and jukes_cantor_distance split off; logic unchanged.
+# - Claude: "How could the maintanability of the scripts be improved? ..."
+#   -> MALFORMED_INPUT, GAP and SATURATED_DISTANCE defined once at the top.
+# - Claude: "...determine more edge cases that should be tested for the
+#   function ComputeDistMatrix..." -> True/False rejected as indices.
+# - ChatGPT (Summary): "Review the scripts and suggest improvements.", then
+#   Claude: "What are the minimal changes which we still should implement?"
+#   -> validation moved into its own functions validate_alignments and
+#   count_sequences; logic unchanged.
+# Claude was also used to explain and test the code; those queries did not
+# change it.
 
 import math
 
@@ -47,8 +49,9 @@ def validate_alignments(alignments):
             raise ValueError(MALFORMED_INPUT)
 
         i, j = key
+        # bool is a subclass of int, so True/False must be excluded explicitly
         if (not isinstance(i, int) or isinstance(i, bool) or i < 0 or
-                not isinstance(j, int) or isinstance(j, bool) or j <= i): # isinstance(j, bool) is to prevent True/False being accepted as int
+                not isinstance(j, int) or isinstance(j, bool) or j <= i):
             raise ValueError(MALFORMED_INPUT)
 
         if not (isinstance(alignment, tuple) and len(alignment) == 2):
