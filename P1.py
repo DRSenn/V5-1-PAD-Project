@@ -1,9 +1,9 @@
 """P1: Parse a sequence file into (label, sequence) pairs."""
 
-# AI use (queries logged as required by the project rules)
-# - ChatGPT, 10 Dec 2026: "How can I improve my ParseSeqFile implementation?"
+# AI use
+# - ChatGPT: "How can I improve my ParseSeqFile implementation?"
 #    -> validation separated into a helper function.
-# - Claude, 14 Dec 2026: "...check the scripts P1_lorqrz, P2_lorqrz, P3_senndav3
+# - Claude: "...check the scripts P1_lorqrz, P2_lorqrz, P3_senndav3
 #   and P4_senndav3 and test if these scripts together would fulfill the project
 #   expectations and work together?" -> sequence upper-cased, because P2 compares
 #   characters case-sensitively.

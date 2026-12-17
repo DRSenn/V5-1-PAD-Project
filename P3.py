@@ -8,8 +8,8 @@
 #   MALFORMED_INPUT, GAP and SATURATED_DISTANCE defined once at the top.
 # - Claude: "...determine more edge cases that should be tested for the function
 #   ComputeDistMatrix..." -> True/False rejected as indices.
-# - ChatGPT, 17 Dec 2026: "<Lorena's prompt>", then Claude: "What are the minimal
-#   changes which we still should implement?" -> validation moved into
+# - ChatGPT (Summary): "Review the scripts and suggest improvements.", then Claude: "What are the minimal
+#   changes which we still should implement?" -> validation moved into it's own function
 #   validate_alignments and count_sequences; logic unchanged.
 # Claude was also used to explain and test the code; those queries did not change it.
 

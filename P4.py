@@ -1,7 +1,7 @@
 """P4: Cluster sequences using WPGMA."""
 
 # AI use (queries logged as required by the project rules)
-# - Claude, 5 Dec 2026: "Please assess the scripts P1_senndav3 - P4_senndav3 determine
+# - Claude: "Please assess the scripts P1_senndav3 - P4_senndav3 determine
 #   how they could be best split into helper functions ..." -> validate_inputs,
 #   build_distance_table, closest_pair and merge_clusters split off; logic unchanged.
 # - Claude: "How could the maintanability of the scripts be improved? ..." ->
