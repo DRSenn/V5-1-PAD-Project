@@ -3,18 +3,24 @@
 # Chat-bot disclosure (course rule: queries must be logged as comments).
 # Tool: Claude (Claude Code, model Claude Fable 5.1). Date: 5 Dec 2026.
 # Query 1: "Please assess the scripts P1_senndav3 - P4_senndav3 determine how
-#   they could be best split into helper functions without unnecessary addition
-#   of complexity. Please log the prompt in the scripts."
+#           they could be best split into helper functions without unnecessary addition
+#           of complexity. Please log the prompt in the scripts."
 # Outcome: a review, then (on request) the split of the original single
 #          function into the helper functions below. The logic is unchanged; the
 #          original code was written by the authors.
-# Query 2: "How could the maintanability of the scripts be improved? Which variables could be renamed to improve clarity, consistency and could be defined once at the beginning?"
-# Outcome: MALFORMED_INPUT, GAP, NUCLEOTIDES, MATCH_SCORES and SATURATED_DISTANCE were defined once at the beginning of the script.
-# Query 3: "Please assess the validate_inputs function and determine more edge cases that should be tested for the function Cluster. Please log the prompt in the script."
-# Outcome: isinstance(j, bool) was added to the input validation to prevent True/False from being accepted as integers.
-#          math.isclose was used to compare floating point numbers instead of == to avoid false negatives due to rounding errors.
-#          Section which checks for 0 on the diagonal was added to the input validation to ensure that the distance matrix is valid.
-#           math.isfinite was used to check for NaN and infinity values in the distance matrix.
+# Query 2: "How could the maintanability of the scripts be improved? Which variables could be 
+#           renamed to improve clarity, consistency and could be defined once at the beginning?"
+# Outcome: MALFORMED_INPUT, GAP, NUCLEOTIDES, MATCH_SCORES and SATURATED_DISTANCE were defined
+#          once at the beginning of the script.
+# Query 3: "Please assess the validate_inputs function and determine more edge cases that should
+#           be tested for the function Cluster. Please log the prompt in the script."
+# Outcome: isinstance(j, bool) was added to the input validation to prevent True/False from being
+#          accepted as integers.
+#          math.isclose was used to compare floating point numbers instead of == to avoid false
+#          negatives due to rounding errors.
+#          Section which checks for 0 on the diagonal was added to the input validation to ensure
+#          that the distance matrix is valid.
+#          math.isfinite was used to check for NaN and infinity values in the distance matrix.
 
 
 import math
